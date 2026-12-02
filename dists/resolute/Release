@@ -1,28 +1,28 @@
 Origin: PrismLauncher
 Label: PrismLauncher
 Codename: resolute
-Date: Thu, 22 Oct 2026 14:12:25 UTC
+Date: Wed, 02 Dec 2026 15:10:39 UTC
 Architectures: amd64 arm64
 Components: main
 Description: Prism Launcher repository for Debian and Ubuntu
 MD5Sum:
- a7a597a49d723e0fe2da868214935222 1476 main/binary-amd64/Packages
- e502ebaed417f9d6b8128c898001a9a1 816 main/binary-amd64/Packages.gz
+ 5b0981fc2e5e281b5228c596d01a72b0 1484 main/binary-amd64/Packages
+ 0ce9922ccd241b2bfcadebfc7aeb801b 819 main/binary-amd64/Packages.gz
  a850adc6f017d9f3d99332305aa0be7f 140 main/binary-amd64/Release
- a3aa4025333b57758065be7a55d87b6f 1476 main/binary-arm64/Packages
- eafdf22ba88bee3d245bbd36d9f75a4a 817 main/binary-arm64/Packages.gz
+ 729efecac4ea82a6ad02ff40bdf6f1f0 1484 main/binary-arm64/Packages
+ f16fe2a93428cd1e7d8183fb36e0e820 823 main/binary-arm64/Packages.gz
  6d08b9924d19767a3be001868f6b8707 140 main/binary-arm64/Release
 SHA1:
- fa75313cae3e44859247f9dac95010e9cd007a05 1476 main/binary-amd64/Packages
- edbff3ef92a38f9e0733b2959ef08ae1b7c4d438 816 main/binary-amd64/Packages.gz
+ 9c01d95ce218ad70972407599400b1412111e28e 1484 main/binary-amd64/Packages
+ b202d857a459957ab370e09099b4d06282e8e9e4 819 main/binary-amd64/Packages.gz
  869c4ecdf79c6ff1d924e8143c525ea2c2152adc 140 main/binary-amd64/Release
- 98606ee5cef34396c936bde920f2a42d1081fc6d 1476 main/binary-arm64/Packages
- 4050c59219fa327d13567d662ce9e83a9b75b492 817 main/binary-arm64/Packages.gz
+ 0282ac5c6de90ccaf5bd2adfea096c2d2760ac8e 1484 main/binary-arm64/Packages
+ bb6d360b5851f0724f9245329b545c67f2bc0cec 823 main/binary-arm64/Packages.gz
  8543c836cb59b131f8f295beecf5951744b098f3 140 main/binary-arm64/Release
 SHA256:
- 3f21af8657f28582492281742a025ca195e74562906e4db01d18e92b74a90181 1476 main/binary-amd64/Packages
- 6aca7ada5c9b18006cdbb4384a51637d746289bbd280590be99271127376a2cf 816 main/binary-amd64/Packages.gz
+ 797e106c8d3c5a2fe340f9577b2ee23874ba74c4a6cddf5bb41bcc46c9fc87f8 1484 main/binary-amd64/Packages
+ 66c9664e5f43c35ce06cfb3f212f45fa77bb786904cf1fe6af5f7d97fc845313 819 main/binary-amd64/Packages.gz
  a1bc7606ddeeff9539ec020067b90b5c248441d7227b6f544bbd958af47988c7 140 main/binary-amd64/Release
- a1acf23423d35d4457725c8dcd64e44a07468364199c9aa51c2099535bd55f88 1476 main/binary-arm64/Packages
- 2090ef94cf4e2bf2aa435238aa80716c9a66ca8bd93c5bc24bd0c28524f7cb53 817 main/binary-arm64/Packages.gz
+ 9bbc95b0c03f3675f606f11d516a1df2d51841825c8662dc5eff516c4b2bdc4a 1484 main/binary-arm64/Packages
+ 01b4b0dd92357a6b961f0249a5c966e617ac5d1b71a53d18f7fb8317128942b1 823 main/binary-arm64/Packages.gz
  37a2cb63323a5c15e512ed9ccf4e81a19273d39fd3d4a59e6343f6ee92003046 140 main/binary-arm64/Release
